@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="widget_preview_bg">#111318</color>
+    <color name="widget_preview_card">#1D2027</color>
+    <color name="widget_preview_badge">#264777</color>
+    <color name="widget_preview_accent">#A7C8FF</color>
+    <color name="widget_preview_text">#E2E2E9</color>
+    <color name="widget_preview_subtext">#A0A6B1</color>
+</resources>

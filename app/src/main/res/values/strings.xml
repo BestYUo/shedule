@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Уроки</string>
+    <string name="widget_name">Расписание на сегодня (4×2)</string>
+    <string name="widget_description">Показывает список уроков на сегодня в стиле Material You</string>
+</resources>

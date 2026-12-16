@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_bg">#3F5F90</color>
+    <color name="widget_preview_bg">#F7F9FF</color>
+    <color name="widget_preview_card">#E8EEF9</color>
+    <color name="widget_preview_badge">#D5E3FF</color>
+    <color name="widget_preview_accent">#2B5EA7</color>
+    <color name="widget_preview_text">#191C20</color>
+    <color name="widget_preview_subtext">#5B6068</color>
+</resources>
